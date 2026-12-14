@@ -1,4 +1,4 @@
-"""AirPointer: local webcam pointer with a practice-first interface."""
+"""Gesture Controlled Virtual Mouse: local webcam pointer with a practice-first interface."""
 import argparse
 from queue import Queue, Empty
 from time import monotonic
@@ -64,7 +64,7 @@ def run(args):
     stop_voice = None
     paused = args.live
     last, until = '', 0
-    window = 'AirPointer'
+    window = 'Gesture Controlled Virtual Mouse'
     try:
         if not cap.isOpened():
             raise RuntimeError('Camera unavailable. Check permissions or try --camera 1.')
