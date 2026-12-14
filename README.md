@@ -1,18 +1,20 @@
-# AirPointer
+# Gesture Controlled Virtual Mouse
 
-AirPointer is an independently developed Python application that turns a webcam into a desktop mouse. Move your open hand to position the pointer, pinch to click or drag, and use optional offline voice commands for actions like double-clicking.
+> Gesture Controlled Virtual Mouse makes human computer interaction simple by making use of Hand Gestures and Voice Commands. The computer requires almost no direct contact. All i/o operations can be virtually controlled by using static and dynamic hand gestures along with a voice assistant. This project makes use of the state-of-art Machine Learning and Computer Vision algorithms to recognize hand gestures and voice commands, which works smoothly without any additional hardware requirements. It leverages models such as CNN implemented by [MediaPipe](https://github.com/google/mediapipe) running on top of pybind11. It consists of two modules: One which works direct on hands by making use of MediaPipe Hand detection, and other which makes use of Gloves of any uniform color. Currently it works on Windows platform.
+
+**Current implementation** — This version uses a webcam for bare-hand tracking and an optional microphone for offline voice commands. It supports the mouse actions listed below. Glove tracking and general system I/O control are outside this version’s scope.
 
 [Windows setup](#get-started-on-windows) · [Gesture guide](#gesture-guide) · [Voice controls](#optional-offline-voice-controls)
 
 ## Features
 
-- **Practice mode** shows the gestures AirPointer detects without moving your desktop cursor.
+- **Practice mode** shows the gestures the app detects without moving your desktop cursor.
 - **Live mode** starts paused and releases a held drag if the camera loses track of your hand.
 - **Local processing** keeps camera frames and microphone audio on your computer.
 
 ## Get started on Windows
 
-Use Python 3.11 or 3.12 (64-bit), a webcam and a desktop session. Download the [project ZIP](https://github.com/kantamani67/AirPointer/archive/refs/heads/main.zip), extract it and open PowerShell in the folder containing `airpointer.py`.
+Use Python 3.11 or 3.12 (64-bit), a webcam and a desktop session. Download the [project ZIP](https://github.com/kantamani67/GestureControlledVirtualMouse/archive/refs/heads/main.zip), extract it and open PowerShell in the folder containing `airpointer.py`.
 
 ```powershell
 py -3.12 -m venv .venv
