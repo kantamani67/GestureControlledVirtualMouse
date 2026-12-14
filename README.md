@@ -4,103 +4,97 @@ Control a desktop pointer with one hand and a webcam. AirPointer tracks the base
 
 ## Animated demonstrations
 
-Expand a control to see the hand movement and its effect side by side. Try it in **practice mode** first.
+**[Watch the full reference video on YouTube](https://www.youtube.com/watch?v=ufm6tfgo-OA)** · [AirPointer gesture guide](#gesture-guide)
 
-These silent loops are AI illustrations with simulated desktop responses. The dots show MediaPipe hand landmarks. The yellow marker highlights the point or fingertips used for each action. The clips are not webcam recordings.
-
-### Mouse and session controls
+These clips show [xenon-19’s Gesture Controller](https://github.com/xenon-19/Gesture_Controller), as featured in [Neuro-Cursor](https://github.com/Pardhiv-Chebrolu/Neuro-Cursor). AirPointer uses different controls. Expand each example to compare the two.
 
 <details open>
-<summary><strong>01 · Move the cursor</strong></summary>
+<summary><strong>01 · Neutral gesture</strong></summary>
 
-Open your hand and move it inside the tracking rectangle. The pointer follows the base of your middle finger.
+An open palm stops the reference controller. In AirPointer, an open palm moves the pointer. Press **Space** in the preview window to pause or resume.
 
-![An open palm rises and falls while the pointer follows its path.](demo/move.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/palm.gif" alt="Gesture Controller demonstration of neutral gesture" width="711">
 
 </details>
 
 <details>
-<summary><strong>02 · Pause and resume · keyboard</strong></summary>
+<summary><strong>02 · Move the cursor</strong></summary>
 
-Focus the preview and press **Space**. The pointer stays still even when your hand moves. Press **Space** again to resume. With voice enabled, you can also say **pause** or **resume**.
+The reference uses a V sign. In AirPointer, move your open hand inside the tracking rectangle.
 
-![The hand moves while the paused pointer stays fixed, then tracking resumes.](demo/pause.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/e20edfb1f368ffa600d96bd91031942ec97cb2ab/demo_media/move%20mouse.gif" alt="Gesture Controller demonstration of move the cursor" width="711">
 
 </details>
 
 <details>
 <summary><strong>03 · Left click</strong></summary>
 
-Briefly touch your thumb to your index finger. Release to select an item.
+The reference folds the index finger from a V sign. In AirPointer, briefly pinch your thumb and index finger, then release.
 
-![An index pinch selects the Projects folder.](demo/left.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/left%20click.gif" alt="Gesture Controller demonstration of left click" width="711">
 
 </details>
 
 <details>
 <summary><strong>04 · Right click</strong></summary>
 
-Briefly touch your thumb to your middle finger. Release to open the context menu.
+The reference folds the middle finger from a V sign. In AirPointer, briefly pinch your thumb and middle finger, then release.
 
-![A middle finger pinch opens a folder menu.](demo/right.gif)
-
-</details>
-
-<details>
-<summary><strong>05 · Double click · optional voice</strong></summary>
-
-Start AirPointer with the [offline voice model](#optional-offline-voice-controls). Keep your hand open over the item and say **double click**.
-
-![A voice command opens the Projects folder.](demo/double.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/right%20click.gif" alt="Gesture Controller demonstration of right click" width="711">
 
 </details>
 
 <details>
-<summary><strong>06 · Scroll vertically</strong></summary>
+<summary><strong>05 · Double click</strong></summary>
 
-Touch your thumb to your ring finger. Hold the pinch and move your hand up or down. Separate your fingers to stop.
+The reference brings two fingers together. In AirPointer, enable [offline voice controls](#optional-offline-voice-controls), keep your hand open and say **double click**.
 
-![A ring finger pinch moves up to reveal earlier entries in a list.](demo/scroll.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/double%20click.gif" alt="Gesture Controller demonstration of double click" width="711">
+
+</details>
+
+<details>
+<summary><strong>06 · Scrolling</strong></summary>
+
+The reference shows horizontal and vertical scrolling. AirPointer supports vertical scrolling. Pinch your thumb and ring finger and move your hand up or down.
+
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/Scrolling.gif" alt="Gesture Controller demonstration of scrolling" width="711">
 
 </details>
 
 <details>
 <summary><strong>07 · Drag and drop</strong></summary>
 
-Point at an item, then hold your thumb and index finger together for at least **0.45 seconds**. Move your hand and release over the destination.
+The reference uses a fist. In AirPointer, hold a thumb–index pinch for at least **0.45 seconds**, move the item and release.
 
-![A sustained index pinch moves a folder into a drop area.](demo/drag.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/drag%20and%20drop.gif" alt="Gesture Controller demonstration of drag and drop" width="711">
 
 </details>
 
 <details>
 <summary><strong>08 · Select multiple items</strong></summary>
 
-In a file manager that supports drag selection, start on empty space. Hold an index pinch, drag a rectangle across the items, then release. This uses the same drag action as moving a file.
+In AirPointer, start a thumb–index drag over empty space and draw a selection rectangle in an app that supports it.
 
-![A selection rectangle expands to cover four folders.](demo/select.gif)
-
-</details>
-
-### Design concepts
-
-These two previews show possible future controls. The current app does **not** adjust volume or brightness.
-
-<details>
-<summary><strong>09 · Volume control · concept</strong></summary>
-
-An example of how hand height could adjust the sound level in a dedicated audio mode.
-
-![A simulated volume slider follows the height of an open palm.](demo/volume.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/multiple%20item%20selection.gif" alt="Gesture Controller demonstration of select multiple items" width="711">
 
 </details>
 
 <details>
-<summary><strong>10 · Brightness control · concept</strong></summary>
+<summary><strong>09 · Volume control · reference only</strong></summary>
 
-An example of how moving an open palm could adjust display brightness in a dedicated display mode.
+The reference uses a vertical pinch movement to change system volume. AirPointer does not control volume.
 
-![A simulated brightness indicator changes with hand height.](demo/brightness.gif)
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/Volume%20control.gif" alt="Gesture Controller demonstration of volume control" width="711">
+
+</details>
+
+<details>
+<summary><strong>10 · Brightness control · reference only</strong></summary>
+
+The reference uses a horizontal pinch movement to change display brightness. AirPointer does not control brightness.
+
+<img src="https://raw.githubusercontent.com/xenon-19/Gesture_Controller/9be82cfc75aa4c04fff0e12dd4de853f9d83a101/demo_media/Brigntness%20Control.gif" alt="Gesture Controller demonstration of brightness control" width="711">
 
 </details>
 
