@@ -1,5 +1,16 @@
 # Gesture Controlled Virtual Mouse
 
+> [!TIP]
+> **[Try Here — Open the AirPointer playground](https://airpointer-kantamani67.dressyjay16.chatgpt.site/)**
+>
+> We built a separate browser demo so you can try the virtual mouse without installing anything. Select **Start camera** and move your open palm to guide the cursor. Pinch your thumb and index finger briefly to like the postcard, then hold the pinch and drag it into the dashed box.
+>
+> You can also play with a mouse or touchscreen. The cursor stays inside the play area, and camera frames stay on your device.
+
+| Start with the Alpine lake postcard | Change scenes and complete all five controls |
+| :---: | :---: |
+| [![AirPointer with the postcard, drop target and gesture guide](docs/airpointer/playground.jpg)](https://airpointer-kantamani67.dressyjay16.chatgpt.site/) | [![Afterglow postcard in the target with all five actions checked off](docs/airpointer/perfect-drop.jpg)](https://airpointer-kantamani67.dressyjay16.chatgpt.site/) |
+
 > Gesture Controlled Virtual Mouse makes human computer interaction simple by making use of Hand Gestures and Voice Commands. The computer requires almost no direct contact. All i/o operations can be virtually controlled by using static and dynamic hand gestures along with a voice assistant. This project makes use of the state-of-art Machine Learning and Computer Vision algorithms to recognize hand gestures and voice commands, which works smoothly without any additional hardware requirements. It leverages models such as CNN implemented by [MediaPipe](https://github.com/google/mediapipe) running on top of pybind11. It consists of two modules: One which works direct on hands by making use of MediaPipe Hand detection, and other which makes use of Gloves of any uniform color. Currently it works on Windows platform.
 
 **Current implementation** — This version uses a webcam for bare-hand tracking and an optional microphone for offline voice commands. It supports the mouse actions listed below. Glove tracking and general system I/O control are outside this version’s scope.
